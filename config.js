@@ -5,7 +5,7 @@ window.INVITATION = {
   groomTelugu: 'శెట్టి దుర్గాప్రసాద్', brideTelugu: 'కర్రి దేవి సాయి పూజిత',
   groomFamily: 'Setti family', brideFamily: 'Karri family',
   groomParents: 'Setti Subbarao & Setti Pushpavathi', brideParents: 'Karri Srinu (Late) & Karri Sita Ratnam',
-  groomParentsTelugu: 'శెట్టి సుబ్బారావు & శెట్టి పుష్పవతి',
+  groomParentsTelugu: 'శెట్టి సుబ్బారావు & శెట్టి పుష్పావతి',
   brideParentsTelugu: 'కర్రి శ్రీను (స్వర్గీయులు) & కర్రి సీతారత్నం',
   venueTelugu: 'శ్రీ సాయి అలేఖ్య ఫంక్షనల్ హాల్',
   addressTelugu: 'కాట్రావులపల్లి, జగ్గంపేట, ఆంధ్రప్రదేశ్',
