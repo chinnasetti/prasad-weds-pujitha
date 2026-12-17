@@ -18,14 +18,16 @@ window.INVITATION = {
   homeMaps: 'https://www.google.com/maps/dir/?api=1&destination=17.1477493%2C82.1486061',
   autoOpenDelay: 6000, // automatic entrance opening after six seconds
   scrollSpeed: 66, // pixels per second
-  haldiDay: 16, haldiTime: '4:00 PM IST', lunchDay: 18, lunchTime: '11:30 AM IST',
+  pellikodukuDay: 17, pellikodukuTime: '8:15 AM IST',
+  haldiDay: 17, haldiTime: '6:00 PM IST', lunchDay: 18, lunchTime: '11:30 AM IST',
   couplePhoto: 'assets/optimized/couple-watercolour.jpg',
   groomPhoto: 'assets/optimized/groom-watercolour.jpg',
   gallery: ['assets/optimized/rings-watercolour.jpg', 'assets/optimized/petals-watercolour.jpg', 'assets/optimized/standing-watercolour.jpg'],
   bridePhoto: 'assets/optimized/bride-watercolour.jpg',
   audio: {src:'assets/wedding-music.m4a', title:'Wedding background song', volume:0.35, license:'User supplied; permission to use confirmed'},
   events: [
-    {name:'Mangala Snanam (Haldi)', te:'మంగళస్నానం', day:16, time:'4:00 PM IST', motif:'♧'},
+    {name:'Pellikoduku Ceremony', te:'పెళ్లికొడుకు చేయుట', day:17, time:'8:15 AM IST', motif:'✧'},
+    {name:'Mangala Snanam (Haldi)', te:'మంగళస్నానం', day:17, time:'6:00 PM IST', motif:'♧'},
     {name:'Wedding', te:'శుభ వివాహం', day:18, motif:'✧', time:'8:04 PM IST', wedding:true}
   ]
 };
